@@ -1,0 +1,13 @@
+/target/
+/target/debug/
+/target/doc/
+/target/release/
+*.o
+*.d
+*.so
+*.dylib
+*.dll
+.DS_Store
+*.swp
+*.swo
+*~
